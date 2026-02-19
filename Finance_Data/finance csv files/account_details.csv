@@ -1,0 +1,103 @@
+CustomerID,AccountID,AccountType,DateOpened,BranchLocation,CurrentBalance
+C101,A101,Checking,2018-03-15,"Bengaluru Branch, Brigade Rd",54320.50
+C102,A102,Savings,2019-07-28,"Pune Branch, MG Rd",98765.43
+C103,A103,Loan,2017-11-10,"Chennai Branch, Anna Salai",-250000.00
+C104,A104,Checking,2020-02-05,"Ahmedabad Branch, SG Hwy",12345.67
+C105,A105,Savings,2018-11-08,"Delhi Branch, Ring Rd",1500000.00
+C106,A106,Checking,2019-04-20,"Kolkata Branch, Park St",45678.90
+C107,A107,Loan,2018-10-01,"Hyderabad Branch, Banjara Hills",-500000.00
+C108,A108,Savings,2020-01-03,"Mumbai Branch, Marine Drive",67890.12
+C109,A109,Checking,2018-06-25,"Chennai Branch, East Coast Rd",89012.34
+C110,A110,Loan,2019-08-16,"Mumbai Branch, Juhu Rd",-75000.00
+C111,A111,Savings,2019-03-01,"Bengaluru Branch, Koramangala",210000.00
+C112,A112,Checking,2020-05-21,"Pune Branch, FC Rd",34567.89
+C113,A113,Loan,2017-10-15,"Chennai Branch, OMR Rd",-100000.00
+C114,A114,Savings,2020-03-12,"Ahmedabad Branch, Satellite",23456.78
+C115,A115,Checking,2018-07-06,"Delhi Branch, Noida Sec 18",90123.45
+C116,A116,Loan,2019-02-19,"Kolkata Branch, Gariahat",-90000.00
+C117,A117,Checking,2018-10-02,"Hyderabad Branch, Jubilee Hills",10000.00
+C118,A118,Savings,2020-12-15,"Mumbai Branch, Bandra West",56789.01
+C119,A119,Checking,2018-06-05,"Chennai Branch, Mylapore",78901.23
+C120,A120,Loan,2019-08-24,"Mumbai Branch, Versova",-120000.00
+C121,A121,Savings,2019-01-17,"Bengaluru Branch, Indiranagar",350000.00
+C122,A122,Checking,2020-06-26,"Pune Branch, JM Rd",21000.00
+C123,A123,Loan,2017-12-03,"Chennai Branch, Velachery Rd",-300000.00
+C124,A124,Checking,2020-04-18,"Ahmedabad Branch, Prahlad Nagar",15000.00
+C125,A125,Savings,2018-08-10,"Delhi Branch, Defence Colony",2000000.00
+C126,A126,Loan,2019-03-30,"Kolkata Branch, Salt Lake",-65000.00
+C127,A127,Checking,2018-09-12,"Hyderabad Branch, Gachibowli",70000.00
+C128,A128,Savings,2020-01-05,"Mumbai Branch, Colaba",25000.00
+C129,A129,Loan,2018-05-15,"Chennai Branch, T Nagar",-180000.00
+C130,A130,Checking,2019-10-23,"Mumbai Branch, Lokhandwala",48000.00
+C131,A131,Savings,2019-02-11,"Bengaluru Branch, JP Nagar",180000.00
+C132,A132,Loan,2019-04-16,"Pune Branch, Koregaon Park",-45000.00
+C133,A133,Checking,2018-01-10,"Chennai Branch, Adyar",95000.00
+C134,A134,Savings,2020-05-28,"Ahmedabad Branch, CG Rd",18000.00
+C135,A135,Checking,2019-07-13,"Delhi Branch, Connaught Place",110000.00
+C136,A136,Loan,2019-01-08,"Kolkata Branch, Ballygunge",-110000.00
+C137,A137,Checking,2018-08-20,"Hyderabad Branch, Begumpet",55000.00
+C138,A138,Savings,2020-03-01,"Mumbai Branch, Peddar Rd",17000.00
+C139,A139,Loan,2018-04-03,"Chennai Branch, Nungambakkam",-80000.00
+C140,A140,Checking,2019-09-12,"Mumbai Branch, Worli",52000.00
+C141,A141,Savings,2019-03-23,"Bengaluru Branch, Ulsoor",220000.00
+C142,A142,Checking,2020-06-18,"Pune Branch, Shivaji Nagar",27000.00
+C143,A143,Loan,2017-10-05,"Chennai Branch, Mogappair",-280000.00
+C144,A144,Checking,2020-04-06,"Ahmedabad Branch, Vastrapur",14000.00
+C145,A145,Savings,2018-12-26,"Delhi Branch, Punjabi Bagh",1900000.00
+C146,A146,Loan,2019-02-13,"Kolkata Branch, Jadavpur",-70000.00
+C147,A147,Checking,2018-07-09,"Hyderabad Branch, Kondapur",68000.00
+C148,A148,Savings,2020-01-21,"Mumbai Branch, Hiranandani",22000.00
+C149,A149,Loan,2018-05-30,"Chennai Branch, Guindy",-160000.00
+C150,A150,Checking,2019-10-11,"Mumbai Branch, Malad West",47000.00
+C151,A151,Savings,2019-01-09,"Bengaluru Branch, Whitefield",260000.00
+C152,A152,Loan,2019-04-05,"Pune Branch, Kalyani Nagar",-50000.00
+C153,A153,Checking,2017-09-18,"Chennai Branch, Besant Nagar",92000.00
+C154,A154,Savings,2020-02-23,"Ahmedabad Branch, Science City",16000.00
+C155,A155,Checking,2018-06-08,"Delhi Branch, Mayur Vihar",105000.00
+C156,A156,Loan,2019-01-14,"Kolkata Branch, New Town",-100000.00
+C157,A157,Checking,2018-07-30,"Hyderabad Branch, Manikonda",58000.00
+C158,A158,Savings,2019-11-12,"Mumbai Branch, Breach Candy",20000.00
+C159,A159,Loan,2018-03-16,"Chennai Branch, Anna Nagar",-70000.00
+C160,A160,Checking,2019-07-03,"Mumbai Branch, Pali Hill",51000.00
+C161,A161,Savings,2018-12-31,"Bengaluru Branch, Jayanagar",190000.00
+C162,A162,Checking,2020-05-20,"Pune Branch, Deccan Gymkhana",30000.00
+C163,A163,Loan,2017-09-01,"Chennai Branch, Kodambakkam",-320000.00
+C164,A164,Checking,2020-01-17,"Ahmedabad Branch, Bopal",13000.00
+C165,A165,Savings,2019-04-24,"Delhi Branch, Hauz Khas",2100000.00
+C166,A166,Loan,2019-09-10,"Kolkata Branch, Dum Dum",-85000.00
+C167,A167,Checking,2018-02-06,"Hyderabad Branch, Madhapur",72000.00
+C168,A168,Savings,2020-09-02,"Mumbai Branch, Powai",19000.00
+C169,A169,Loan,2018-10-21,"Chennai Branch, Velachery",-170000.00
+C170,A170,Checking,2019-03-09,"Mumbai Branch, Andheri West",49000.00
+C171,A171,Savings,2019-07-16,"Bengaluru Branch, Banashankari",200000.00
+C172,A172,Checking,2020-09-28,"Pune Branch, Viman Nagar",24000.00
+C173,A173,Loan,2018-01-14,"Chennai Branch, Perungudi",-290000.00
+C174,A174,Savings,2020-06-05,"Ahmedabad Branch, Chandkheda",12000.00
+C175,A175,Checking,2018-11-22,"Delhi Branch, Dwarka",115000.00
+C176,A176,Loan,2019-05-17,"Kolkata Branch, Behala",-95000.00
+C177,A177,Checking,2018-11-01,"Hyderabad Branch, Hitech City",65000.00
+C178,A178,Savings,2020-12-15,"Mumbai Branch, Goregaon East",18000.00
+C179,A179,Loan,2018-08-03,"Chennai Branch, Pallavaram",-150000.00
+C180,A180,Checking,2019-01-31,"Mumbai Branch, Juhu",53000.00
+C181,A181,Savings,2019-02-20,"Bengaluru Branch, HRBR Layout",185000.00
+C182,A182,Loan,2019-07-09,"Pune Branch, Erandwane",-55000.00
+C183,A183,Checking,2018-01-07,"Chennai Branch, Tambaram",98000.00
+C184,A184,Savings,2020-03-24,"Ahmedabad Branch, Motera",17000.00
+C185,A185,Checking,2018-06-18,"Delhi Branch, Vasant Vihar",120000.00
+C186,A186,Loan,2019-11-03,"Kolkata Branch, Tollygunge",-125000.00
+C187,A187,Checking,2018-04-11,"Hyderabad Branch, Banjara Hills",75000.00
+C188,A188,Savings,2020-09-28,"Mumbai Branch, Versova",21000.00
+C189,A189,Loan,2018-12-16,"Chennai Branch, Vadapalani",-190000.00
+C190,A190,Checking,2019-06-10,"Mumbai Branch, Bandra East",50000.00
+C191,A191,Savings,2019-01-05,"Bengaluru Branch, Marathahalli",215000.00
+C192,A192,Loan,2019-05-21,"Pune Branch, Hinjewadi",-60000.00
+C193,A193,Checking,2018-10-12,"Chennai Branch, Sholinganallur",85000.00
+C194,A194,Savings,2020-08-11,"Ahmedabad Branch, Paldi",15000.00
+C195,A195,Checking,2018-03-29,"Delhi Branch, Greater Kailash",110000.00
+C196,A196,Loan,2019-08-16,"Kolkata Branch, Rajarhat",-115000.00
+C197,A197,Checking,2018-12-31,"Hyderabad Branch, Kukatpally",60000.00
+C198,A198,Savings,2020-06-22,"Mumbai Branch, Kandivali West",23000.00
+C199,A199,Loan,2018-02-04,"Chennai Branch, Adambakkam",-175000.00
+C200,A200,Checking,2019-09-14,"Mumbai Branch, Dadar West",46000.00
+
+

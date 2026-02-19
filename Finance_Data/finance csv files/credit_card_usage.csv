@@ -1,0 +1,101 @@
+CustomerID,CardType,CreditLimit_INR,CurrentDebt_INR,AvgMonthlySpend_INR,PaymentBehavior
+C101,Visa Platinum,500000,120000,45000,Auto-Pay
+C102,Mastercard Gold,100000,35000,12000,Manual Full Payment
+C103,Visa Signature,1000000,450000,180000,Auto-Pay
+C104,Mastercard Standard,50000,22000,8000,Minimum Payment
+C105,Amex Platinum,2000000,800000,300000,Manual Full Payment
+C106,Visa Gold,150000,60000,22000,Auto-Pay
+C107,Mastercard World,4000000,1500000,500000,Auto-Pay
+C108,Visa Standard,60000,28000,10000,Minimum Payment
+C109,Mastercard Signature,750000,250000,90000,Auto-Pay
+C110,Visa Gold,200000,90000,35000,Manual Full Payment
+C111,Mastercard Platinum,600000,210000,80000,Auto-Pay
+C112,Visa Standard,70000,32000,11000,Minimum Payment
+C113,Mastercard Signature,900000,300000,110000,Auto-Pay
+C114,Visa Standard,40000,18000,6000,Minimum Payment
+C115,Mastercard Platinum,800000,280000,100000,Auto-Pay
+C116,Visa Gold,120000,50000,18000,Manual Full Payment
+C117,Mastercard World,550000,180000,70000,Auto-Pay
+C118,Visa Standard,50000,25000,9000,Minimum Payment
+C119,Mastercard Signature,300000,110000,40000,Auto-Pay
+C120,Visa Platinum,500000,190000,65000,Manual Full Payment
+C121,Mastercard Platinum,700000,260000,95000,Auto-Pay
+C122,Visa Standard,80000,38000,13000,Minimum Payment
+C123,Mastercard World,3500000,1300000,450000,Auto-Pay
+C124,Visa Standard,30000,15000,5000,Minimum Payment
+C125,Amex Platinum,2500000,1000000,400000,Manual Full Payment
+C126,Visa Gold,100000,42000,15000,Auto-Pay
+C127,Mastercard Platinum,450000,150000,55000,Auto-Pay
+C128,Visa Standard,55000,26000,9500,Minimum Payment
+C129,Mastercard Signature,600000,220000,75000,Auto-Pay
+C130,Visa Gold,250000,110000,40000,Manual Full Payment
+C131,Mastercard Platinum,550000,190000,70000,Auto-Pay
+C132,Visa Standard,65000,30000,10000,Minimum Payment
+C133,Mastercard Signature,850000,290000,105000,Auto-Pay
+C134,Visa Standard,35000,16000,5500,Minimum Payment
+C135,Amex Platinum,1800000,750000,280000,Manual Full Payment
+C136,Visa Gold,130000,55000,20000,Auto-Pay
+C137,Mastercard World,500000,170000,60000,Auto-Pay
+C138,Visa Standard,45000,21000,7500,Minimum Payment
+C139,Mastercard Signature,700000,240000,85000,Auto-Pay
+C140,Visa Gold,220000,100000,38000,Manual Full Payment
+C141,Mastercard Platinum,650000,230000,88000,Auto-Pay
+C142,Visa Standard,75000,36000,12000,Minimum Payment
+C143,Mastercard World,3200000,1200000,420000,Auto-Pay
+C144,Visa Standard,25000,12000,4000,Minimum Payment
+C145,Amex Platinum,1900000,800000,310000,Manual Full Payment
+C146,Visa Gold,110000,48000,16000,Auto-Pay
+C147,Mastercard Platinum,580000,200000,75000,Auto-Pay
+C148,Visa Standard,40000,19000,6800,Minimum Payment
+C149,Mastercard Signature,780000,270000,92000,Auto-Pay
+C150,Visa Gold,240000,105000,39000,Manual Full Payment
+C151,Mastercard Platinum,620000,220000,83000,Auto-Pay
+C152,Visa Standard,85000,40000,14000,Minimum Payment
+C153,Mastercard Signature,950000,320000,115000,Auto-Pay
+C154,Visa Standard,30000,14000,4500,Minimum Payment
+C155,Amex Platinum,1850000,780000,290000,Manual Full Payment
+C156,Visa Gold,140000,60000,21000,Auto-Pay
+C157,Mastercard World,530000,190000,68000,Auto-Pay
+C158,Visa Standard,50000,24000,8500,Minimum Payment
+C159,Mastercard Signature,720000,250000,89000,Auto-Pay
+C160,Visa Gold,230000,100000,37000,Manual Full Payment
+C161,Mastercard Platinum,680000,240000,90000,Auto-Pay
+C162,Visa Standard,90000,42000,15000,Minimum Payment
+C163,Mastercard World,3400000,1250000,440000,Auto-Pay
+C164,Visa Standard,20000,10000,3500,Minimum Payment
+C165,Amex Platinum,2200000,900000,350000,Manual Full Payment
+C166,Visa Gold,120000,50000,18000,Auto-Pay
+C167,Mastercard Platinum,560000,195000,72000,Auto-Pay
+C168,Visa Standard,40000,18000,6500,Minimum Payment
+C169,Mastercard Signature,760000,260000,91000,Auto-Pay
+C170,Visa Gold,210000,95000,36000,Manual Full Payment
+C171,Mastercard Platinum,610000,215000,81000,Auto-Pay
+C172,Visa Standard,80000,38000,13500,Minimum Payment
+C173,Mastercard World,3100000,1150000,410000,Auto-Pay
+C174,Visa Standard,25000,11000,3800,Minimum Payment
+C175,Amex Platinum,1750000,730000,270000,Manual Full Payment
+C176,Visa Gold,110000,46000,15000,Auto-Pay
+C177,Mastercard Platinum,540000,185000,68000,Auto-Pay
+C178,Visa Standard,45000,20000,7000,Minimum Payment
+C179,Mastercard Signature,740000,255000,86000,Auto-Pay
+C180,Visa Gold,235000,100000,38000,Manual Full Payment
+C181,Mastercard Platinum,630000,225000,84000,Auto-Pay
+C182,Visa Standard,88000,41000,14500,Minimum Payment
+C183,Mastercard Signature,960000,330000,118000,Auto-Pay
+C184,Visa Standard,32000,15000,5200,Minimum Payment
+C185,Amex Platinum,1880000,790000,295000,Manual Full Payment
+C186,Visa Gold,135000,58000,20500,Auto-Pay
+C187,Mastercard World,510000,180000,65000,Auto-Pay
+C188,Visa Standard,48000,23000,8000,Minimum Payment
+C189,Mastercard Signature,790000,275000,94000,Auto-Pay
+C190,Visa Gold,245000,108000,40000,Manual Full Payment
+C191,Mastercard Platinum,640000,230000,86000,Auto-Pay
+C192,Visa Standard,92000,43000,15500,Minimum Payment
+C193,Mastercard Signature,980000,340000,120000,Auto-Pay
+C194,Visa Standard,28000,13000,4200,Minimum Payment
+C195,Amex Platinum,1950000,820000,320000,Manual Full Payment
+C196,Visa Gold,115000,49000,16500,Auto-Pay
+C197,Mastercard Platinum,570000,198000,70000,Auto-Pay
+C198,Visa Standard,42000,19500,6900,Minimum Payment
+C199,Mastercard Signature,770000,265000,90000,Auto-Pay
+C200,Visa Gold,225000,98000,37500,Manual Full Payment

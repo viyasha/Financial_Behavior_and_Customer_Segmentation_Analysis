@@ -1,0 +1,101 @@
+CustomerID,FirstName,LastName,DOB,Address,CreditScore,IncomeBracket,Age,Age_Segment,CreditScore_segment,City
+C101,Aarav,Sharma,1985-03-12,"45, Brigade Rd, Bengaluru, 560001",710,Above 10L,40,Mid Adult,Good, Bengaluru
+C102,Sanya,Verma,1992-07-25,"12, MG Rd, Pune, 411001",650,5L-10L,33,Early Adult,Fair, Pune
+C103,Rohan,Singh,1978-11-05,"89, Anna Salai, Chennai, 600002",780,Above 10L,47,Mature Adult,Very Good, Chennai
+C104,Meera,Patel,1995-01-30,"56, SG Hwy, Assam, 380015",620,Below 5L,30,Early Adult,Fair, Assam
+C105,Virat,Kohli,1988-11-05,"34, Ring Rd, Delhi, 110024",810,Above 10L,37,Mid Adult,Excellent, Delhi
+C106,Priya,Das,1990-04-18,"22, Park St, Kolkata, 700016",690,5L-10L,35,Mid Adult,Good, Kolkata
+C107,Arjun,Reddy,1983-09-07,"7, Banjara Hills, Hyderabad, 500034",740,Above 10L,42,Mid Adult,Good, Hyderabad
+C108,Diya,Nair,1997-12-01,"15, Marine Drive, Mumbai, 400020",670,Below 5L,27,Early Adult,Fair, Mumbai
+C109,Karthik,Pillai,1981-06-21,"67, East Coast Rd, Chennai, 600041",760,Above 10L,44,Mid Adult,Very Good, Chennai
+C110,Tanisha,Gupta,1994-08-14,"90, Juhu Rd, Mumbai, 400049",640,5L-10L,31,Early Adult,Fair, Mumbai
+C111,Rahul,Sharma,1986-02-28,"3, Koramangala, Bengaluru, 560034",720,Above 10L,39,Mid Adult,Good, Bengaluru
+C112,Neha,Jain,1991-05-19,"11, FC Rd, Pune, 411004",680,5L-10L,34,Early Adult,Good, Pune
+C113,Amit,Kumar,1979-10-11,"55, OMR Rd, Chennai, 600097",790,Above 10L,46,Mature Adult,Very Good, Chennai
+C114,Anjali,Mehta,1996-03-09,"28, Satellite, Assam, 380015",610,Below 5L,29,Early Adult,Fair, Assam
+C115,Saurabh,Yadav,1987-07-04,"42, Noida Sec 18, Delhi, 110096",800,Above 10L,38,Mid Adult,Very Good, Delhi
+C116,Ishaan,Bose,1993-02-17,"8, Gariahat, Kolkata, 700029",660,5L-10L,32,Early Adult,Fair, Kolkata
+C117,Shruti,Rao,1984-09-29,"19, Jubilee Hills, Hyderabad, 500033",730,Above 10L,41,Mid Adult,Good, Hyderabad
+C118,Vivek,Soni,1998-12-10,"77, Bandra West, Mumbai, 400050",630,Below 5L,26,Early Adult,Fair, Mumbai
+C119,Sneha,Krishnan,1982-06-03,"14, Mylapore, Chennai, 600004",770,Above 10L,43,Mid Adult,Very Good, Chennai
+C120,Arnav,Malhotra,1995-08-22,"60, Versova, Mumbai, 400061",650,5L-10L,30,Early Adult,Fair, Mumbai
+C121,Kavya,Sharma,1989-01-15,"2, Indiranagar, Bengaluru, 560038",700,Above 10L,36,Mid Adult,Good, Bengaluru
+C122,Aditya,Verma,1990-06-24,"9, JM Rd, Pune, 411005",690,5L-10L,35,Mid Adult,Good, Pune
+C123,Shreya,Singh,1977-11-30,"44, Velachery Rd, Chennai, 600042",750,Above 10L,47,Mature Adult,Very Good, Chennai
+C124,Manav,Patel,1997-04-16,"31, Prahlad Nagar, Assam, 380015",600,Below 5L,28,Early Adult,Fair, Assam
+C125,Jasmine,Kaur,1988-08-08,"50, Defence Colony, Delhi, 110024",820,Above 10L,37,Mid Adult,Excellent, Delhi
+C126,Anirudh,Chakraborty,1992-03-27,"10, Salt Lake, Kolkata, 700091",680,5L-10L,33,Early Adult,Good, Kolkata
+C127,Tara,Reddy,1985-09-09,"23, Gachibowli, Hyderabad, 500032",760,Above 10L,40,Mid Adult,Very Good, Hyderabad
+C128,Rishi,Nair,1999-01-01,"88, Colaba, Mumbai, 400005",640,Below 5L,26,Early Adult,Fair, Mumbai
+C129,Samaira,Pillai,1980-05-12,"17, T Nagar, Chennai, 600017",780,Above 10L,45,Mature Adult,Very Good, Chennai
+C130,Vivaan,Gupta,1994-10-21,"66, Lokhandwala, Mumbai, 400053",670,5L-10L,31,Early Adult,Fair, Mumbai
+C131,Ayesha,Sharma,1987-02-09,"4, JP Nagar, Bengaluru, 560078",710,Above 10L,38,Mid Adult,Good, Bengaluru
+C132,Yash,Jain,1991-04-14,"16, Koregaon Park, Pune, 411001",660,5L-10L,34,Early Adult,Fair, Pune
+C133,Khushi,Kumar,1976-12-07,"70, Adyar, Chennai, 600020",790,Above 10L,48,Mature Adult,Very Good, Chennai
+C134,Dhruv,Mehta,1998-05-25,"9, CG Rd, Assam, 380009",620,Below 5L,27,Early Adult,Fair, Assam
+C135,Sara,Yadav,1989-07-11,"33, Connaught Place, Delhi, 110001",800,Above 10L,36,Mid Adult,Very Good, Delhi
+C136,Kabir,Bose,1993-01-05,"12, Ballygunge, Kolkata, 700019",690,5L-10L,32,Early Adult,Good, Kolkata
+C137,Jia,Rao,1986-08-18,"25, Begumpet, Hyderabad, 500016",740,Above 10L,39,Mid Adult,Good, Hyderabad
+C138,Advait,Soni,2000-02-28,"99, Peddar Rd, Mumbai, 400026",630,Below 5L,25,Early Adult,Fair, Mumbai
+C139,Ishita,Krishnan,1981-04-01,"20, Nungambakkam, Chennai, 600034",770,Above 10L,44,Mid Adult,Very Good, Chennai
+C140,Shaurya,Malhotra,1995-09-10,"71, Worli, Mumbai, 400030",650,5L-10L,30,Early Adult,Fair, Mumbai
+C141,Myra,Sharma,1990-03-21,"1, Ulsoor, Bengaluru, 560008",700,Above 10L,35,Mid Adult,Good, Bengaluru
+C142,Reyansh,Verma,1992-06-15,"18, Shivaji Nagar, Pune, 411005",680,5L-10L,33,Early Adult,Good, Pune
+C143,Aadya,Singh,1975-10-02,"40, Mogappair, Chennai, 600037",750,Above 10L,50,Mature Adult,Very Good, Chennai
+C144,Kiara,Patel,1999-04-04,"35, Vastrapur, Assam, 380015",610,Below 5L,26,Early Adult,Fair, Assam
+C145,Aryan,Kohli,1987-12-24,"5, Punjabi Bagh, Delhi, 110026",810,Above 10L,37,Mid Adult,Excellent, Delhi
+C146,Naira,Das,1994-02-11,"14, Jadavpur, Kolkata, 700032",670,5L-10L,31,Early Adult,Fair, Kolkata
+C147,Vivaan,Reddy,1984-07-06,"30, Kondapur, Hyderabad, 500084",730,Above 10L,41,Mid Adult,Good, Hyderabad
+C148,Anaya,Nair,2001-01-19,"101, Hiranandani, Mumbai, 400076",660,Below 5L,24,Young Adult,Fair, Mumbai
+C149,Dev,Pillai,1983-05-28,"27, Guindy, Chennai, 600032",760,Above 10L,42,Mid Adult,Very Good, Chennai
+C150,Lila,Gupta,1996-10-09,"75, Malad West, Mumbai, 400064",640,5L-10L,29,Early Adult,Fair, Mumbai
+C151,Eshan,Sharma,1988-01-07,"8, Whitefield, Bengaluru, 560066",720,Above 10L,37,Mid Adult,Good, Bengaluru
+C152,Myra,Jain,1990-04-03,"21, Kalyani Nagar, Pune, 411006",690,5L-10L,35,Mid Adult,Good, Pune
+C153,Rian,Kumar,1977-09-15,"50, Besant Nagar, Chennai, 600090",780,Above 10L,48,Mature Adult,Very Good, Chennai
+C154,Alia,Mehta,1997-02-20,"48, Science City, Assam, 380060",600,Below 5L,28,Early Adult,Fair, Assam
+C155,Aditya,Yadav,1986-06-06,"40, Mayur Vihar, Delhi, 110091",800,Above 10L,39,Mid Adult,Very Good, Delhi
+C156,Soham,Bose,1991-12-12,"18, New Town, Kolkata, 700135",680,5L-10L,33,Early Adult,Good, Kolkata
+C157,Dia,Rao,1985-07-27,"45, Manikonda, Hyderabad, 500089",740,Above 10L,40,Mid Adult,Good, Hyderabad
+C158,Kabir,Soni,1999-11-09,"110, Breach Candy, Mumbai, 400026",630,Below 5L,26,Early Adult,Fair, Mumbai
+C159,Sana,Krishnan,1980-03-14,"38, Anna Nagar, Chennai, 600040",770,Above 10L,45,Mature Adult,Very Good, Chennai
+C160,Jai,Malhotra,1995-07-01,"82, Pali Hill, Mumbai, 400050",650,5L-10L,30,Early Adult,Fair, Mumbai
+C161,Nina,Sharma,1987-12-31,"10, Jayanagar, Bengaluru, 560041",710,Above 10L,37,Mid Adult,Good, Bengaluru
+C162,Varun,Verma,1993-05-17,"30, Deccan Gymkhana, Pune, 411004",670,5L-10L,32,Early Adult,Fair, Pune
+C163,Ishani,Singh,1974-08-29,"60, Kodambakkam, Chennai, 600024",790,Above 10L,51,Mature Adult,Very Good, Chennai
+C164,Vivaan,Patel,2000-01-15,"55, Bopal, Assam, 380058",610,Below 5L,25,Early Adult,Fair, Assam
+C165,Kriti,Kaur,1989-04-22,"2, Hauz Khas, Delhi, 110016",820,Above 10L,36,Mid Adult,Excellent, Delhi
+C166,Rajat,Chakraborty,1994-09-08,"20, Dum Dum, Kolkata, 700028",660,5L-10L,31,Early Adult,Fair, Kolkata
+C167,Anika,Reddy,1983-02-04,"50, Madhapur, Hyderabad, 500081",730,Above 10L,42,Mid Adult,Good, Hyderabad
+C168,Leo,Nair,2001-08-30,"120, Powai, Mumbai, 400076",640,Below 5L,24,Young Adult,Fair, Mumbai
+C169,Mira,Pillai,1982-10-19,"45, Velachery, Chennai, 600042",760,Above 10L,43,Mid Adult,Very Good, Chennai
+C170,Arin,Gupta,1996-03-07,"90, Andheri West, Mumbai, 400058",680,5L-10L,29,Early Adult,Good, Mumbai
+C171,Aarush,Sharma,1986-07-14,"15, Banashankari, Bengaluru, 560070",700,Above 10L,39,Mid Adult,Good, Bengaluru
+C172,Kiara,Jain,1992-09-26,"35, Viman Nagar, Pune, 411014",690,5L-10L,33,Early Adult,Good, Pune
+C173,Reyansh,Kumar,1978-01-11,"77, Perungudi, Chennai, 600096",750,Above 10L,47,Mature Adult,Very Good, Chennai
+C174,Myra,Mehta,1998-06-03,"65, Chandkheda, Assam, 382424",600,Below 5L,27,Early Adult,Fair, Assam
+C175,Ishaan,Yadav,1985-11-20,"55, Dwarka, Delhi, 110075",810,Above 10L,40,Mid Adult,Excellent, Delhi
+C176,Tia,Bose,1990-05-15,"25, Behala, Kolkata, 700034",670,5L-10L,35,Mid Adult,Fair, Kolkata
+C177,Neil,Rao,1984-10-28,"60, Hitech City, Hyderabad, 500081",740,Above 10L,41,Mid Adult,Good, Hyderabad
+C178,Saira,Soni,2002-04-12,"130, Goregaon East, Mumbai, 400063",630,Below 5L,23,Young Adult,Fair, Mumbai
+C179,Dev,Krishnan,1981-08-01,"52, Pallavaram, Chennai, 600043",770,Above 10L,44,Mid Adult,Very Good, Chennai
+C180,Alisha,Malhotra,1997-01-29,"95, Juhu, Mumbai, 400049",650,5L-10L,28,Early Adult,Fair, Mumbai
+C181,Liam,Sharma,1989-02-18,"20, HRBR Layout, Bengaluru, 560043",710,Above 10L,36,Mid Adult,Good, Bengaluru
+C182,Eva,Verma,1991-07-07,"40, Erandwane, Pune, 411004",660,5L-10L,34,Early Adult,Fair, Pune
+C183,Noah,Singh,1976-12-05,"88, Tambaram, Chennai, 600045",790,Above 10L,48,Mature Adult,Very Good, Chennai
+C184,Chloe,Patel,1999-03-22,"75, Motera, Assam, 380005",620,Below 5L,26,Early Adult,Fair, Assam
+C185,Mia,Kaur,1988-06-16,"10, Vasant Vihar, Delhi, 110057",800,Above 10L,37,Mid Adult,Very Good, Delhi
+C186,Leo,Chakraborty,1993-11-01,"30, Tollygunge, Kolkata, 700033",690,5L-10L,32,Early Adult,Good, Kolkata
+C187,Zoe,Reddy,1985-04-09,"70, Banjara Hills, Hyderabad, 500034",720,Above 10L,40,Mid Adult,Good, Hyderabad
+C188,Max,Nair,2000-09-25,"150, Versova, Mumbai, 400061",640,Below 5L,25,Early Adult,Fair, Mumbai
+C189,Ruby,Pillai,1980-12-14,"65, Vadapalani, Chennai, 600026",780,Above 10L,44,Mid Adult,Very Good, Chennai
+C190,Jack,Gupta,1994-06-08,"100, Bandra East, Mumbai, 400051",670,5L-10L,31,Early Adult,Fair, Mumbai
+C191,Lily,Sharma,1987-01-03,"25, Marathahalli, Bengaluru, 560037",700,Above 10L,38,Mid Adult,Good, Bengaluru
+C192,Oscar,Jain,1992-05-19,"45, Hinjewadi, Pune, 411057",680,5L-10L,33,Early Adult,Good, Pune
+C193,Holly,Kumar,1977-10-10,"90, Sholinganallur, Chennai, 600119",750,Above 10L,48,Mature Adult,Very Good, Chennai
+C194,Luke,Mehta,1997-08-08,"85, Paldi, Assam, 380007",610,Below 5L,28,Early Adult,Fair, Assam
+C195,Amy,Yadav,1986-03-27,"60, Greater Kailash, Delhi, 110048",810,Above 10L,39,Mid Adult,Excellent, Delhi
+C196,Ryan,Bose,1991-08-14,"40, Rajarhat, Kolkata, 700136",660,5L-10L,34,Early Adult,Fair, Kolkata
+C197,Ella,Rao,1984-12-29,"80, Kukatpally, Hyderabad, 500072",730,Above 10L,40,Mid Adult,Good, Hyderabad
+C198,Sam,Soni,2001-06-20,"170, Kandivali West, Mumbai, 400067",650,Below 5L,24,Young Adult,Fair, Mumbai
+C199,Ivy,Krishnan,1983-02-02,"70, Adambakkam, Chennai, 600088",760,Above 10L,42,Mid Adult,Very Good, Chennai
+C200,Ben,Malhotra,1996-09-12,"110, Dadar West, Mumbai, 400028",640,5L-10L,29,Early Adult,Fair, Mumbai

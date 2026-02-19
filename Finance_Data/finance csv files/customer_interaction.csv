@@ -1,0 +1,101 @@
+CustomerID,InteractionID,InteractionDate,Channel,Reason,SatisfactionScore
+C101,I201,2024-09-20,Call,Transaction Inquiry,4
+C102,I202,2022-03-21,Email,Account Opening Status,5
+C103,I203,2024-09-09,Branch Visit,Loan Application Follow-up,4
+C104,I204,2022-01-23,Call,Debit Card Blocked,1
+C105,I205,2023-11-17,Email,Investment Advice Request,5
+C106,I206,2021-12-25,Call,Credit Card Limit Increase,3
+C107,I207,2020-10-13,Branch Visit,Wealth Management Inquiry,5
+C108,I208,2024-09-29,Call,ATM Withdrawal Error,2
+C109,I209,2022-05-23,Email,Online Banking Issue,3
+C110,I210,2022-03-22,Call,Personal Loan Inquiry,4
+C111,I211,2024-09-05,Branch Visit,FD Opening,5
+C112,I212,2021-03-04,Call,Checkbook Request,4
+C113,I213,2022-05-25,Email,Home Loan Status,5
+C114,I214,2023-11-14,Call,Account Closure Inquiry,1
+C115,I215,2025-12-20,Branch Visit,Investment Review,5
+C116,I216,2021-09-13,Call,EMI Date Change,2
+C117,I217,2022-11-22,Email,Statement Request,4
+C118,I218,2023-10-23,Call,Unauthorized Transaction,1
+C119,I219,2024-11-19,Branch Visit,Credit Card Application,4
+C120,I220,2025-05-05,Call,Loan Repayment Inquiry,3
+C121,I221,2025-04-24,Email,General Inquiry,5
+C122,I222,2023-11-20,Call,Internet Banking Down,2
+C123,I223,2025-11-11,Branch Visit,Open Joint Account,5
+C124,I224,2021-12-12,Call,Charges Inquiry,1
+C125,I225,2022-05-23,Email,Amex Benefits,5
+C126,I226,2023-09-04,Call,Fixed Deposit Rates,4
+C127,I227,2024-03-15,Branch Visit,Mortgage Inquiry,5
+C128,I228,2023-05-06,Call,Lost ATM Card,1
+C129,I229,2021-11-20,Email,Insurance Inquiry,4
+C130,I230,2020-12-21,Call,Online Transfer Failed,2
+C131,I231,2021-11-24,Branch Visit,Cheque Deposit,5
+C132,I232,2022-10-23,Call,Account Balance Inquiry,4
+C133,I233,2023-11-24,Email,Tax Statement Request,5
+C134,I234,2023-12-25,Call,Loan Declined Reason,1
+C135,I235,2024-05-26,Branch Visit,Investment Discussion,5
+C136,I236,2021-03-20,Call,Credit Card Statement,3
+C137,I237,2023-05-21,Email,Branch Location,4
+C138,I238,2020-03-22,Call,Suspicious Activity,1
+C139,I239,2023-11-23,Branch Visit,Update Address,4
+C140,I240,2021-02-24,Call,Credit Card Payment,3
+C141,I241,2025-08-25,Email,Loan Foreclosure,5
+C142,I242,2025-04-26,Call,UPI Limit Increase,4
+C143,I243,2022-09-10,Branch Visit,Discuss Will/Trust,5
+C144,I244,2023-10-21,Call,Account Inactivity Fee,1
+C145,I245,2024-11-12,Email,Forex Card Inquiry,5
+C146,I246,2024-12-03,Call,Cheque Status,4
+C147,I247,2021-11-24,Branch Visit,Business Account Opening,5
+C148,I248,2022-11-15,Call,Account Closed Incorrectly,1
+C149,I249,2024-04-06,Email,RTGS Issue,3
+C150,I250,2021-11-20,Call,Credit Score Check,4
+C151,I251,2023-09-21,Branch Visit,Mutual Fund Purchase,5
+C152,I252,2022-03-21,Call,Debit Card Reissue,4
+C153,I253,2020-04-03,Email,PPF Account Inquiry,5
+C154,I254,2021-06-24,Call,Minimum Balance Issue,1
+C155,I255,2022-11-25,Branch Visit,Investment Planning,5
+C156,I256,2023-11-16,Call,Credit Limit Increase Declined,2
+C157,I257,2024-12-20,Email,NEFT Transfer Delay,3
+C158,I258,2021-11-21,Call,Fraudulent Transaction,1
+C159,I259,2025-09-12,Branch Visit,Credit Card Upgrade,4
+C160,I260,2022-11-03,Call,Loan Eligibility Check,4
+C161,I261,2024-04-24,Email,Home Insurance Quote,5
+C162,I262,2021-02-05,Call,General Inquiry,4
+C163,I263,2022-09-26,Branch Visit,Open Corporate Account,5
+C164,I264,2024-04-20,Call,Account Dormant Issue,1
+C165,I265,2023-05-21,Email,Rewards Program Inquiry,5
+C166,I266,2025-11-22,Call,FD Maturity Inquiry,4
+C167,I267,2023-06-23,Branch Visit,Car Loan Inquiry,5
+C168,I268,2022-11-24,Call,Passbook Update,3
+C169,I269,2021-04-25,Email,Swift Transfer Help,4
+C170,I270,2022-11-09,Call,Online Payment Issue,2
+C171,I271,2023-09-20,Branch Visit,RD Setup,5
+C172,I272,2024-04-04,Call,Login Password Reset,4
+C173,I273,2021-02-21,Email,Bank Guarantee Request,5
+C174,I274,2025-04-23,Call,Charges Dispute,1
+C175,I275,2020-01-04,Branch Visit,NRI Account Opening,5
+C176,I276,2022-11-25,Call,Loan Status Check,4
+C177,I277,2024-12-16,Email,Trade Finance Inquiry,5
+C178,I278,2022-04-20,Call,Card Declined,2
+C179,I279,2024-04-11,Branch Visit,Fixed Income Products,5
+C180,I280,2025-10-22,Call,General Account Inquiry,4
+C181,I281,2023-09-23,Email,KYC Update,5
+C182,I282,2025-11-24,Call,App Bug Report,3
+C183,I283,2022-03-25,Branch Visit,Open Demat Account,5
+C184,I284,2025-11-26,Call,Account Freeze,1
+C185,I285,2025-09-20,Email,Tax Deduction Inquiry,5
+C186,I286,2023-10-21,Call,Credit Card Annual Fee,3
+C187,I287,2021-11-22,Branch Visit,Review Portfolio,5
+C188,I288,2025-09-23,Call,Transaction Declined,2
+C189,I289,2022-11-14,Email,Mortgage Rates,4
+C190,I290,2023-05-25,Call,Online Payment Failed,2
+C191,I291,2021-02-16,Branch Visit,Loan Restructure Inquiry,4
+C192,I292,2025-03-10,Call,Account Statement Not Received,3
+C193,I293,2023-06-11,Email,Swift Code Request,4
+C194,I294,2021-05-22,Call,Account Opening Delay,1
+C195,I295,2023-02-23,Branch Visit,Discuss Retirement Plan,5
+C196,I296,2021-04-14,Call,Credit Card Missing,1
+C197,I297,2023-06-15,Email,Cheque Book Request,4
+C198,I298,2025-10-06,Call,Charges Clarification,2
+C199,I299,2021-12-12,Branch Visit,Open Minor Account,4
+C200,I300,2021-10-11,Call,NEFT Not Credited,2

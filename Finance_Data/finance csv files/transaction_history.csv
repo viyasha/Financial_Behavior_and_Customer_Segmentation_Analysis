@@ -1,0 +1,102 @@
+AccountID,TransactionID,Date,Amount,Type,Merchant,Category
+A101,T101,2023-11-26,250.00,Debit,Cafe Coffee Day,Food & Dining
+A102,T102,2025-12-02,6000.00,Credit,Employer XYZ,Income
+A103,T103,2021-05-12,450.75,Debit,Amazon,Shopping
+A104,T104,2023-03-20,1400.00,Debit,Electricity Board,Bills & Utilities
+A105,T105,2022-11-24,300.00,Debit,Swiggy,Food & Dining
+A106,T106,2021-07-18,12000.00,Credit,Salary Deposit,Income
+A107,T107,2025-04-09,25000.00,Debit,Bank Loan Repayment,Finance
+A108,T108,2024-05-16,55.50,Debit,Local Grocer,Groceries
+A109,T109,2022-11-17,1500.00,Credit,Freelance Payment,Income
+A110,T110,2025-01-28,99.99,Debit,Netflix,Entertainment
+A111,T111,2023-05-30,60000.00,Credit,Investment Returns,Income
+A112,T112,2025-06-26,750.00,Debit,Big Bazaar,Shopping
+A113,T113,2021-11-27,3500.00,Debit,Rent Payment,Bills & Utilities
+A114,T114,2022-12-28,45000.00,Debit,Car Loan EMI,Finance
+A115,T115,2025-01-06,120.00,Debit,Starbucks,Food & Dining
+A116,T116,2022-11-24,2500.00,Credit,Cash Deposit,Income
+A117,T117,2023-10-23,550.00,Debit,Zomato,Food & Dining
+A118,T118,2025-11-20,900.00,Debit,Water Bill,Bills & Utilities
+A119,T119,2023-03-21,7500.00,Debit,Personal Loan Payment,Finance
+A120,T120,2021-03-12,18000.00,Credit,Interest Earned,Income
+A121,T121,2023-02-19,380.00,Debit,Walmart,Groceries
+A122,T122,2021-04-09,70.00,Debit,Spotify,Entertainment
+A123,T123,2025-11-26,10000.00,Debit,Home Loan EMI,Finance
+A124,T124,2024-11-23,240.00,Debit,Uber,Travel
+A125,T125,2025-11-05,600.00,Credit,Gift,Income
+A126,T126,2021-02-19,1500.00,Debit,Reliance Digital,Shopping
+A127,T127,2025-10-07,280.00,Debit,Internet Bill,Bills & Utilities
+A128,T128,2023-11-27,9000.00,Debit,Education Loan,Finance
+A129,T129,2022-03-28,100.00,Debit,Local Bakery,Food & Dining
+A130,T130,2025-01-19,1800.00,Credit,Cash Deposit,Income
+A131,T131,2021-03-26,200.00,Debit,Ola,Travel
+A132,T132,2022-12-17,50.00,Debit,Gym Membership,Health & Fitness
+A133,T133,2022-11-18,700.00,Debit,Lifestyle Stores,Shopping
+A134,T134,2021-09-19,1600.00,Debit,Mobile Recharge,Bills & Utilities
+A135,T135,2025-03-06,12000.00,Debit,Business Loan Repayment,Finance
+A136,T136,2022-09-17,350.00,Debit,Subway,Food & Dining
+A137,T137,2023-11-08,18000.00,Credit,Investment Sale,Income
+A138,T138,2025-03-29,850.00,Debit,Croma,Shopping
+A139,T139,2025-04-26,450.00,Debit,Gas Bill,Bills & Utilities
+A140,T140,2021-09-27,30000.00,Debit,Home Loan EMI,Finance
+A141,T141,2024-11-28,130.00,Debit,Burger King,Food & Dining
+A142,T142,2022-12-29,300.00,Credit,Cashback,Income
+A143,T143,2023-03-26,60.00,Debit,Amazon Prime,Entertainment
+A144,T144,2024-09-27,2200.00,Debit,Travel Fare,Travel
+A145,T145,2022-10-18,6500.00,Debit,Personal Loan,Finance
+A146,T146,2021-11-09,600.00,Debit,Dominos Pizza,Food & Dining
+A147,T147,2022-09-16,4500.00,Credit,Freelance Pay,Income
+A148,T148,2025-11-27,35.00,Debit,Tea Stall,Food & Dining
+A149,T149,2025-02-18,180.00,Credit,Gift Card Redeem,Income
+A150,T150,2021-11-09,18000.00,Debit,Car Loan,Finance
+A151,T151,2025-12-26,900.00,Debit,Zara,Shopping
+A152,T152,2023-11-17,800.00,Debit,Insurance Premium,Bills & Utilities
+A153,T153,2021-10-10,450.00,Debit,Book My Show,Entertainment
+A154,T154,2025-11-19,12000.00,Credit,Dividends Received,Income
+A155,T155,2022-11-12,5000.00,Debit,Gym Membership Fee,Health & Fitness
+A156,T156,2025-04-27,1300.00,Debit,Groceries Store,Groceries
+A157,T157,2025-01-10,2800.00,Debit,Flight Ticket,Travel
+A158,T158,2021-02-09,60.00,Debit,Google Drive,Bills & Utilities
+A159,T159,2025-11-18,120.00,Credit,Cash Deposit,Income
+A160,T160,2025-01-27,1000.00,Debit,Shoppers Stop,Shopping
+A161,T161,2021-12-21,500.00,Debit,Phone Bill,Bills & Utilities
+A162,T162,2025-11-29,11000.00,Debit,Home Renovation Loan,Finance
+A163,T163,2021-08-13,650.00,Debit,KFC,Food & Dining
+A164,T164,2023-11-27,3500.00,Credit,Project Payment,Income
+A165,T165,2022-04-19,130.00,Debit,Tea/Coffee Shop,Food & Dining
+A166,T166,2025-11-29,90.00,Debit,Bus Fare,Travel
+A167,T167,2023-09-12,8000.00,Debit,Medical Loan,Finance
+A168,T168,2020-11-10,800.00,Debit,H&M,Shopping
+A169,T169,2022-04-28,220.00,Debit,Netflix Subscription,Entertainment
+A170,T170,2025-03-10,14000.00,Credit,Interest from FD,Income
+A171,T171,2020-03-12,500.00,Debit,Pizza Hut,Food & Dining
+A172,T172,2025-02-27,120.00,Debit,Book Store,Shopping
+A173,T173,2021-09-18,950.00,Debit,Water Connection Bill,Bills & Utilities
+A174,T174,2025-11-29,28000.00,Debit,Home Loan Payment,Finance
+A175,T175,2022-11-09,90.00,Debit,Cafe,Food & Dining
+A176,T176,2023-10-21,180.00,Credit,Cash Deposit,Income
+A177,T177,2023-11-28,220.00,Debit,Museum Entry,Entertainment
+A178,T178,2021-02-09,550.00,Debit,Train Ticket,Travel
+A179,T179,2025-12-26,7000.00,Debit,Car Repair Loan,Finance
+A180,T180,2022-01-20,400.00,Debit,Barista,Food & Dining
+A181,T181,2025-12-21,7000.00,Credit,Consulting Fees,Income
+A182,T182,2023-11-22,45.00,Debit,Grocery Shop,Groceries
+A183,T183,2025-10-24,12.00,Debit,Newspaper,Bills & Utilities
+A184,T184,2021-11-07,16000.00,Debit,Vehicle Loan EMI,Finance
+A185,T185,2022-12-18,600.00,Debit,Max Fashion,Shopping
+A186,T186,2022-07-09,180.00,Debit,Internet Bill,Bills & Utilities
+A187,T187,2024-11-26,1800.00,Credit,Dividends,Income
+A188,T188,2025-09-08,280.00,Debit,Gym Fee,Health & Fitness
+A189,T189,2021-02-11,5000.00,Debit,Investment Loan,Finance
+A190,T190,2021-03-10,750.00,Debit,Food Delivery,Food & Dining
+A191,T191,2022-04-24,1300.00,Debit,Flight,Travel
+A192,T192,2024-09-07,35.00,Debit,Cloud Storage,Bills & Utilities
+A193,T193,2025-11-18,60.00,Credit,Refund,Income
+A194,T194,2024-01-09,1100.00,Debit,Clothing Store,Shopping
+A195,T195,2023-11-16,600.00,Debit,Mobile Recharge,Bills & Utilities
+A196,T196,2022-12-17,10000.00,Debit,Home Loan Top Up,Finance
+A197,T197,2021-09-08,450.00,Debit,Restaurant Bill,Food & Dining
+A198,T198,2022-03-29,2200.00,Credit,Cash Deposit,Income
+A199,T199,2023-04-26,110.00,Debit,Movie Ticket,Entertainment
+A200,T200,2024-09-09,90.00,Debit,Cab Fare,Travel
+
